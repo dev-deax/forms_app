@@ -1,4 +1,4 @@
-export 'providers/providers.dart';
+export 'blocs/blocs.dart';
 export 'screens/home_screen.dart';
 export 'screens/screens.dart';
 export 'widgets/widgets.dart';
