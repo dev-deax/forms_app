@@ -1,4 +1,9 @@
 export 'blocs/blocs.dart';
+export 'blocs/counter_bloc/counter_bloc.dart';
+export 'blocs/counter_cubit/counter_cubit.dart';
+export 'screens/bloc_counter_screen.dart';
+export 'screens/cubits_counter_screen.dart';
 export 'screens/home_screen.dart';
+export 'screens/register_screen.dart';
 export 'screens/screens.dart';
 export 'widgets/widgets.dart';

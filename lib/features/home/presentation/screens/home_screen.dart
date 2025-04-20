@@ -28,6 +28,14 @@ class HomeScreen extends StatelessWidget {
               padding: EdgeInsets.symmetric(horizontal: 10.0),
               child: Divider(),
             ),
+            ListTile(
+              title: const Text('Register'),
+              trailing: const Icon(Icons.arrow_forward_ios),
+              subtitle: const Text('Register'),
+              onTap: () {
+                context.push('/register');
+              },
+            ),
           ],
         ),
       );
