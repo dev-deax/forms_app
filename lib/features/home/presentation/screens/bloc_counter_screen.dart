@@ -16,7 +16,7 @@ class _BlocCounterView extends StatelessWidget {
   const _BlocCounterView();
 
   void increment(BuildContext context, [int value = 1]) {
-    context.read<CounterBloc>().add(CounterIncreased(value));
+    context.read<CounterBloc>().increaseCounter(value);
   }
 
   @override
@@ -25,7 +25,7 @@ class _BlocCounterView extends StatelessWidget {
           title: context.select((CounterBloc bloc) => Text('Bloc Counter: ${bloc.state.transactionCount}')),
           actions: [
             IconButton(
-              onPressed: () => context.read<CounterBloc>().add(const CounterReset()),
+              onPressed: () => context.read<CounterBloc>().resetCounter(),
               icon: const Icon(Icons.refresh),
             ),
           ],

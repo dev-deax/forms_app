@@ -22,4 +22,12 @@ class CounterBloc extends Bloc<CounterEvent, CounterBlocState> {
       counter: 0,
     ));
   }
+
+  void increaseCounter([int value = 1]) {
+    add(CounterIncreased(value));
+  }
+
+  void resetCounter() {
+    add(const CounterReset());
+  }
 }

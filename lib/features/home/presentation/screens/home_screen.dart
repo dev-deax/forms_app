@@ -5,28 +5,30 @@ class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      body: ListView(
-        children: [
-          ListTile(
-            title: Text('Cubits'),
-            trailing: Icon(Icons.arrow_forward_ios),
-            subtitle: Text('Cubits Counter'),
-            onTap: () {
-              context.push('/cubits');
-            },
-          ),
-          ListTile(
-            title: Text('Bloc'),
-            trailing: Icon(Icons.arrow_forward_ios),
-            subtitle: Text('Bloc Counter'),
-            onTap: () {
-              context.push('/bloc');
-            },
-          ),
-        ],
-      ),
-    );
-  }
+  Widget build(BuildContext context) => Scaffold(
+        body: ListView(
+          children: [
+            ListTile(
+              title: const Text('Cubits'),
+              trailing: const Icon(Icons.arrow_forward_ios),
+              subtitle: const Text('Cubits Counter'),
+              onTap: () {
+                context.push('/cubits');
+              },
+            ),
+            ListTile(
+              title: const Text('BLoC'),
+              trailing: const Icon(Icons.arrow_forward_ios),
+              subtitle: const Text('BLoC Counter'),
+              onTap: () {
+                context.push('/bloc');
+              },
+            ),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 10.0),
+              child: Divider(),
+            ),
+          ],
+        ),
+      );
 }
