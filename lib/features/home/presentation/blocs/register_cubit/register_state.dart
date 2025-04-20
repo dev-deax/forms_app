@@ -9,30 +9,33 @@ enum RegisterFormStatus {
 
 class RegisterFomState extends Equatable {
   const RegisterFomState({
-    this.username = '',
-    this.email = '',
-    this.password = '',
+    this.username = const UsernameInput.pure(),
+    this.email = const EmailInput.pure(),
+    this.password = const PasswordInput.pure(),
     this.status = RegisterFormStatus.invalid,
+    this.isValid = false,
   });
-  final String username;
-  final String email;
-  final String password;
+  final UsernameInput username;
+  final EmailInput email;
+  final PasswordInput password;
   final RegisterFormStatus status;
+  final bool isValid;
 
   RegisterFomState copyWith({
-    String? username,
-    String? email,
-    String? password,
+    UsernameInput? username,
+    EmailInput? email,
+    PasswordInput? password,
     RegisterFormStatus? status,
+    bool? isValid,
   }) =>
       RegisterFomState(
         username: username ?? this.username,
         email: email ?? this.email,
         password: password ?? this.password,
         status: status ?? this.status,
+        isValid: isValid ?? this.isValid,
       );
 
   @override
-  List<Object> get props => [username, email, password, status];
+  List<Object> get props => [username, email, password, status, isValid];
 }
- 
